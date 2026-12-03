@@ -6,3 +6,4 @@ class NameCardV2Consts(BaseStruct):
     canUidHide: bool
     removableModuleMaxCount: int
     approachHideText: str
+    moduleMedalId: str

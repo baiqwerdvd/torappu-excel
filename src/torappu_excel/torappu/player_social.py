@@ -12,4 +12,5 @@ class PlayerSocial(BaseStruct):
     assistCharList: list[PlayerFriendAssist | None]
     yesterdayReward: PlayerSocialReward
     medalBoard: PlayerMedalBoard | None = field(default=None)
+    medalBoardList: list[PlayerMedalBoard] | None = field(default=None)
     starFriendFlag: int | None = None

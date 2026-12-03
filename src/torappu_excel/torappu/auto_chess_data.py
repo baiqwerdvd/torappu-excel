@@ -78,6 +78,7 @@ class AutoChessData(BaseStruct):
         bandId: str
         bandName: str
         bandIconId: str
+        conditionType: str | None
         unlockDesc: str | None
 
     class AutoChessBroadcastData(BaseStruct):

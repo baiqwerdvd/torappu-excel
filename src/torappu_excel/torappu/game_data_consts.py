@@ -114,6 +114,7 @@ class GameDataConsts(BaseStruct):
     manufactPromptTime: int
     videoPlayerWebBusType: str
     gachaLogBusType: str
+    communicationChannelBusType: str
     defaultMinMultipleBattleTimes: int
     defaultMaxMultipleBattleTimes: int
     multipleActionOpen: bool
@@ -130,6 +131,8 @@ class GameDataConsts(BaseStruct):
     avgReaderModeDefaultSetting: "GameDataConsts.AVGReaderModeDefaultSetting"
     friendAddUidLimit: int
     friendUrlFormat: str
+    friendNameCardShowMedalGroupCountLimit: int
+    medalRemakeRedPointTs: int
     isVoucherClassicItemDistinguishable: bool = False
     operatorRecordsStartTime: int = -1
     subProfessionDamageTypePairs: dict[str, SubProfessionAttackType] = field(default_factory=dict)

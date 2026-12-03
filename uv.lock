@@ -623,7 +623,7 @@ wheels = [
 
 [[package]]
 name = "torappu-excel"
-version = "2.7.91"
+version = "2.8.1"
 source = { editable = "." }
 dependencies = [
     { name = "msgspec" },

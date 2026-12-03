@@ -457,6 +457,8 @@ class PlayerRoguelikeV2(BaseStruct):
                     GrowSeed = "GrowSeed"
                     MoveByScrap = "MoveByScrap"
                     UseGold = "UseGold"
+                    AccelerateCharacter = "AccelerateCharacter"
+                    PassFloor = "PassFloor"
 
         class TotemCollection(BaseStruct):
             totem: dict[str, "PlayerRoguelikeV2.OuterData.Collection.ItemUnlockInfo"]

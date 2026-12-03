@@ -90,6 +90,9 @@ class PlayerActivity(BaseStruct, forbid_unknown_fields=True, kw_only=True):
     TYPE_ACT53SIDE: dict[str, Any] = field(default_factory=dict)
     TYPE_ACT54SIDE: dict[str, Any] = field(default_factory=dict)
     ACT_DP: dict[str, Any] = field(default_factory=dict)
+    AUTOCHESS: dict[str, Any] = field(default_factory=dict)
+    REWARD_ONLY: dict[str, Any] = field(default_factory=dict)
+    TYPE_ACT55SIDE: dict[str, Any] = field(default_factory=dict)
 
     class PlayerDefaultActivity(BaseStruct):
         coin: int
@@ -1417,7 +1420,7 @@ class PlayerActivity(BaseStruct, forbid_unknown_fields=True, kw_only=True):
             uid: str
             nickName: str
             nickNumber: str
-            alias: str | None
+            alias: str | None = field(default=None)
 
         class MatchInfo(BaseStruct):
             bannedUntilTs: int
@@ -1434,7 +1437,7 @@ class PlayerActivity(BaseStruct, forbid_unknown_fields=True, kw_only=True):
         coin: int
         favorList: list[str]
         outerOpen: bool
-        game: "PlayerActivity.PlayerAct46SideActivity.PlayerMonopolyGame"
+        game: "PlayerActivity.PlayerAct46SideActivity.PlayerMonopolyGame | None"
         monoStages: dict[str, "PlayerActivity.PlayerAct46SideActivity.PlayerMonopolyStage"]
 
         class PlayerMonopolyGame(BaseStruct):
@@ -1466,10 +1469,10 @@ class PlayerActivity(BaseStruct, forbid_unknown_fields=True, kw_only=True):
                 value: int
                 target: int
 
-        class MonopolyStageStatus(StrEnum):
-            LOCK = "LOCK"
-            UNLOCK = "UNLOCK"
-            PASS = "PASS"
+        class MonopolyStageStatus(IntEnum):
+            LOCK = 0
+            UNLOCK = 1
+            PASS = 2
 
         class PlayerMonopolyStage(BaseStruct):
             state: "PlayerActivity.PlayerAct46SideActivity.MonopolyStageStatus"

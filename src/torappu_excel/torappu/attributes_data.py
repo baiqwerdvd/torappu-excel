@@ -30,6 +30,7 @@ class AttributesData(BaseStruct):
     attractImmune: bool
     teleportImmune: bool
     groundBoundImmune: bool
+    isolateImmune: bool
     palsyImmune: bool | None = field(default=None)
     disarmedCombatImmune: bool | None = field(default=None)
     fearedImmune: bool | None = field(default=None)

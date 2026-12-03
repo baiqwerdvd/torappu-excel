@@ -6,7 +6,7 @@ class PlayerCharRotationPreset(BaseStruct):
     name: str
     background: str
     homeTheme: str
-    profile: str
-    profileInst: int
     slots: list[PlayerCharRotationSlot]
+    profile: str | None = None
+    profileInst: int | None = None
     profileSp: bool | None = None

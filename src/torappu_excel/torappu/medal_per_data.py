@@ -10,6 +10,8 @@ class MedalPerData(BaseStruct):
     medalId: str | None
     medalName: str | None
     medalType: str | None
+    medalSubType: str | None
+    linkId: str | None
     slotId: int | None
     preMedalIdList: list[str] | None
     rarity: MedalRarity

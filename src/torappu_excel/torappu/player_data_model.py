@@ -36,6 +36,7 @@ from .player_monthly_sub_per import PlayerMonthlySubPer
 from .player_name_card_style import PlayerNameCardStyle
 from .player_npc_with_audio import PlayerNpcWithAudio
 from .player_open_server import PlayerOpenServer
+from .player_open_server_v3 import PlayerOpenServerV3
 from .player_performance_story import PlayerPerformanceStory
 from .player_push_flags import PlayerPushFlags
 from .player_recal_rune import PlayerRecalRune
@@ -125,3 +126,5 @@ class PlayerDataModel(BaseStruct):
     monthlySub: dict[str, PlayerMonthlySubPer] | None = None
     reslock: PlayerResLock | None = None
     arkodc: PlayerArkOdc | None = None
+    autochessPerm: PlayerAutoChessPerm | None = None
+    openServerV3: PlayerOpenServerV3 | None = None
